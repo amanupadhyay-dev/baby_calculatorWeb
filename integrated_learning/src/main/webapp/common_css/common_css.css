@@ -1,0 +1,54 @@
+.add-container {
+	width: 600px;
+	margin: 0 auto;
+	padding: 20px;
+	border: 5px solid #ccc;
+	border-radius: 10px;
+	background-color: #f9f9f9;
+}
+
+.sub-container {
+	width: 600px;
+	margin: 0 auto;
+	padding: 20px;
+	border: 5px solid #ccc;
+	border-radius: 10px;
+	background-color: #f9f9f9;
+}
+
+.main-container {
+	width: 600px;
+	margin: 0 auto;
+	padding: 20px;
+	border: 5px solid #ccc;
+	border-radius: 10px;
+	background-color: #f7f7f7;
+}
+.index-Add-container{
+	width: 600px;
+	margin: 0 auto;
+	padding: 20px;
+	border: 5px solid #ccc;
+	border-radius: 10px;
+	background-color: #f9f9f9;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+h1 {
+    color: #0d6efd;
+}
+
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+

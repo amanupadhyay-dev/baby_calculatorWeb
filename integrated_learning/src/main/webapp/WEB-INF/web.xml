@@ -1,0 +1,47 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+  	<servlet-name>AdditionCtl</servlet-name>
+  	<display-name>AdditionCtl</display-name>
+  	<description></description>
+  	<servlet-class>com.integreated.controller.AdditionCtl</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>SubstractionCtl</servlet-name>
+  	<display-name>SubstractionCtl</display-name>
+  	<description></description>
+  	<servlet-class>com.integreated.controller.SubstractionCtl</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>MultiplicationCtl</servlet-name>
+  	<display-name>MultiplicationCtl</display-name>
+  	<description></description>
+  	<servlet-class>com.integreated.controller.MultiplicationCtl</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>DivisionCtl</servlet-name>
+  	<display-name>DivisionCtl</display-name>
+  	<description></description>
+  	<servlet-class>com.integreated.controller.DivisionCtl</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>AdditionCtl</servlet-name>
+  	<url-pattern>/AdditionCtl</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>SubstractionCtl</servlet-name>
+  	<url-pattern>/SubstractionCtl</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>MultiplicationCtl</servlet-name>
+  	<url-pattern>/MultiplicationCtl</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>DivisionCtl</servlet-name>
+  	<url-pattern>/DivisionCtl</url-pattern>
+  </servlet-mapping>
+</web-app>
